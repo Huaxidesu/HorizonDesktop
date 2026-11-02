@@ -1,0 +1,10 @@
+# AI 协作文档，仅本地使用（编写规范随仓库分发）
+/doc/*
+!/doc/注释与Markdown规范.md
+
+# 通用垃圾文件
+.DS_Store
+Thumbs.db
+
+# WorkBuddy 本地工作区数据，不入库
+.workbuddy/
