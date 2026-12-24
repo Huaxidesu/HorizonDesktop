@@ -1,10 +1,8 @@
 # HorizonDesktop
 
-> 编写或修改文档、源码注释前，请先阅读[注释与 Markdown 编写规范](./doc/注释与Markdown规范.md)。
+桌面端客户端历史项目，已取消开发。当前不再维护桌面客户端，请使用 [HorizonApp](https://github.com/Huaxidesu/HorizonApp) 或其他受支持的客户端。
 
-桌面端客户端项目，**已于 2026-10-27 取消开发**（背景见[程序结构](./doc/程序结构.md)），现有文档仅作历史记录；最新协议见 `../Horizon/doc/传输协议与安全.md`。若将来重启开发，技术栈确定后应同步更新[程序结构](./doc/程序结构.md)。
+连接与聊天协议见 [Horizon](https://github.com/Huaxidesu/Horizon) 与 [HorizonChat](https://github.com/Huaxidesu/HorizonChat) 的文档。
 
-## 文档
-
-- [注释与 Markdown 编写规范](./doc/注释与Markdown规范.md)
-- [程序结构](./doc/程序结构.md)
+## 许可
+MIT。
